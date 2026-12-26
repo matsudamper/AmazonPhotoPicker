@@ -11,6 +11,14 @@
         "/^io\\.coil-kt\\.coil3:/"
       ],
       "automerge": true
+    },
+    {
+      "matchPackageNames": [
+        "agp",
+        "com.android.application",
+        "com.android.application:com.android.application.gradle.plugin"
+      ],
+      "enabled": false
     }
   ]
 }
