@@ -44,6 +44,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -91,7 +92,11 @@ fun PickerTheme(content: @Composable () -> Unit) {
         dark -> darkColorScheme()
         else -> lightColorScheme()
     }
-    MaterialTheme(colorScheme = colorScheme, content = content)
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = Typography().withJapaneseLocale(),
+        content = content,
+    )
 }
 
 @Composable
@@ -534,7 +539,7 @@ private fun PickerScreenPendingPreview() {
 @Preview
 @Composable
 private fun SelectedImagePreviewPreview() {
-    MaterialTheme {
+    PickerTheme {
         SelectedImagePreview(
             image = previewUiState(selectedCount = 1, pendingImage = null, downloadingCount = 0)
                 .selectedImages.first(),
@@ -546,7 +551,7 @@ private fun SelectedImagePreviewPreview() {
 
 @Composable
 private fun PickerScreenPreviewTemplate(uiState: PickerUiState) {
-    MaterialTheme {
+    PickerTheme {
         PickerScreenContent(
             uiState = uiState,
             isPickerMode = true,
