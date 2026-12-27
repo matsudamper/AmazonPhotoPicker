@@ -6,7 +6,7 @@ CMDLINE_TOOLS_REVISION="16111833"
 # 揃えないと AGP がビルド中に別バージョンを取りに行く
 BUILD_TOOLS_VERSION="36.0.0"
 # compileSdk と別バージョンの platform を入れても AGP が SDK 未検出で落ちるので、ビルドファイルを正とする
-COMPILE_SDK_FILE="app/build.gradle.kts"
+COMPILE_SDK_FILE="gradle/libs.versions.toml"
 
 if [ -n "${CLAUDE_PROJECT_DIR:-}" ] && [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
   exit 0
