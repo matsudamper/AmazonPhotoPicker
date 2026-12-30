@@ -2,7 +2,7 @@
 agp = "9.4.1"
 androidCompileSdk = "37"
 androidCompileSdkMinor = "2"
-kotlin = "2.4.20"
+kotlin = "2.5.0"
 composeBom = "2026.12.00"
 activityCompose = "1.13.0"
 lifecycle = "2.11.1"
