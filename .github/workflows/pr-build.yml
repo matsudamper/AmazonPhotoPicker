@@ -181,6 +181,8 @@ jobs:
             **/build/test-results/testDebugUnitTest/
 
   preview:
+    # リポジトリの必須チェック名との互換性を維持する
+    name: paparazzi
     runs-on: ubuntu-latest
 
     steps:
